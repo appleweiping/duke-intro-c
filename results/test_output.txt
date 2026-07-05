@@ -1,0 +1,17 @@
+# Duke Intro C Specialization -- Verification Evidence
+# Generated: 2026-07-05 04:31 UTC
+# Toolchain: gcc.exe (Rev2, Built by MSYS2 project) 14.2.0 on Windows (MSYS2 UCRT64)
+
+############################################################
+## 1. UNIT TESTS  (306 assertions total)
+############################################################
+
+### test_cards (card.c / deck.c)
+
+179 checks, 0 failed
+ALL TESTS PASSED
+
+### test_eval (eval.c / input.c poker hand evaluation)
+
+127 checks, 0 failed
+ALL TESTS PASSED

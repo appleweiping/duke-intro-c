@@ -1,0 +1,46 @@
+# Monte Carlo Poker Simulation -- Measured Equities
+# These match published poker equity values, validating the hand
+# evaluator + Monte Carlo engine end-to-end.
+
+############################################################
+## AA vs KK preflop (200,000 trials) -- textbook ~82% / ~18%
+############################################################
+Monte Carlo poker simulation
+  trials=200000  board_size=5  seed=12345
+  Player 1: As Ah
+  Player 2: Ks Kh
+
+Results (200000 trials):
+  Player       Win%     Tie%   Equity%
+  P1         82.23%    0.49%    82.72%
+  P2         17.28%    0.49%    17.77%
+
+############################################################
+## 3-way: AKs vs QQ vs 72o (200,000 trials)
+## published: QQ~46%, AKs~43%, 72o~11.5%
+############################################################
+Monte Carlo poker simulation
+  trials=200000  board_size=5  seed=777
+  Player 1: As Ks
+  Player 2: Qh Qd
+  Player 3: 7c 2d
+
+Results (200000 trials):
+  Player       Win%     Tie%   Equity%
+  P1         42.72%    0.26%    42.97%
+  P2         45.70%    0.26%    45.95%
+  P3         11.33%    0.26%    11.59%
+
+############################################################
+## AA vs KK on a fixed Q-J-5 flop (100,000 trials)
+############################################################
+Monte Carlo poker simulation
+  trials=100000  board_size=5  seed=999
+  Player 1: As Ah
+  Player 2: Ks Kh
+  Board (fixed): Qh Jd 5c
+
+Results (100000 trials):
+  Player       Win%     Tie%   Equity%
+  P1         89.82%    0.00%    89.82%
+  P2         10.18%    0.00%    10.18%

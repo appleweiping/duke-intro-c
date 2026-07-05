@@ -1,0 +1,14 @@
+# Static memory-safety analysis (gcc 14 -fanalyzer)
+# NOTE: -fsanitize=address/undefined does NOT link on MSYS2 UCRT64
+# (no libasan shipped); valgrind/drmemory unavailable on Windows.
+# gcc -fanalyzer is used instead -- it detects leaks, use-after-free,
+# double-free at compile time (CWE-401/415/416).
+
+  [CLEAN] cards/card.c
+  [CLEAN] cards/deck.c
+  [CLEAN] poker/eval.c
+  [CLEAN] poker/input.c
+  [CLEAN] poker/poker.c
+  [CLEAN] poker/main.c
+
+Result: all source files pass -fanalyzer with zero warnings.
