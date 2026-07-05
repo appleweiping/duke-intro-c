@@ -1,0 +1,16 @@
+# build output
+bin/
+*.o
+*.exe
+*.out
+
+# editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# python cache (results/make_figure.py helper)
+__pycache__/
+*.pyc
